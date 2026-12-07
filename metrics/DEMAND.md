@@ -12,3 +12,4 @@ Snapshot of public demand signals. Clones are dominated by this repo's own CI â€
 | 2026-11-21 | 0 | 0 | 0 | 0 | 6 | 5 | none |
 | 2026-11-23 | 0 | 0 | 0 | 0 | ? | ? | none |
 | 2026-11-30 | 0 | 0 | 0 | 0 | ? | ? | none |
+| 2026-12-07 | 0 | 0 | 0 | 1 | ? | ? | none |
