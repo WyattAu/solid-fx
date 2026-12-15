@@ -107,8 +107,8 @@ function extrasGroup([source, label]) {
 }
 
 export default defineConfig({
-  site: 'https://wyattau.github.io',
-  base: '/solid-fx',
+  site: 'https://solid-fx.wyattau.com',
+  base: '/',
   output: 'static',
   integrations: [
     starlight({
