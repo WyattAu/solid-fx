@@ -87,3 +87,16 @@ Install with `bun install`. Every verb is `bun run <script>` or `make <verb>`.
 10. Roadmap gates live in `PLAN.md` (Phase B/C triggers) and `metrics/DEMAND.md`;
     the GPU watchlist and extras batches are signal-gated — do not start new
     widget batches without an external-consumer trigger.
+
+## Where the truth lives
+
+| Concern | File |
+|---|---|
+| Layout, verbs, and rules | `AGENTS.md` |
+| Plan of record | `PLAN.md` |
+| Parity matrix vs upstream | `PARITY.md` |
+| Porting notes | `PORTING.md` |
+| Pattern adoption register | `PATTERN_ADOPTION.md` |
+| QA triage | `QA-TRIAGE.md` |
+| Extras roadmap | `EXTRAS-ROADMAP.md` |
+| Component registry | `registry.json` |
