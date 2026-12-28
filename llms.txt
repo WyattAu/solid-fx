@@ -1,0 +1,12 @@
+# solid-fx
+
+> Animated, interactive **SolidJS** components — a component-for-component port of [react-bits](https://github.com/DavidHDev/react-bits) (TypeScript + Tailwind variant) plus original extras (instruments, data, FX, emergent, OSINT, SEO). Licensed MIT + Commons Clause — derived work, do not sell the library itself. Distributed as installable source via jsrepo.
+
+- [AGENTS.md](AGENTS.md)
+- [EXTRAS-ROADMAP.md](EXTRAS-ROADMAP.md)
+- [PARITY.md](PARITY.md)
+- [PATTERN_ADOPTION.md](PATTERN_ADOPTION.md)
+- [PLAN.md](PLAN.md)
+- [PORTING.md](PORTING.md)
+- [QA-TRIAGE.md](QA-TRIAGE.md)
+- [registry.json](registry.json)
